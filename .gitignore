@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db-journal
+.env
+node_modules/
+functions/__pycache__/
+*.log

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+scraper.log
+thai_law_scrape*.db
+thai_law_scrape*.txt
+.env
+*.env
+node_modules/
+.git/
